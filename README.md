@@ -54,7 +54,7 @@ You need n8n, a Google account, a Gemini API key and a Telegram bot.
 
 **2. n8n**
 1. Import both files from `workflows/`.
-2. Pick your Gemini credential on the Gemini steps and your Telegram credential on the Telegram steps.
+2. Pick your Gemini credential on the Gemini steps, and your Telegram credential on the "Tell me on Telegram" step. Use the same bot for that credential and for `bot_token` below, so everything arrives in one chat.
 3. Open the **Settings** step in each workflow and fill in the values:
 
 | Setting | What goes there |
