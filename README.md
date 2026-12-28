@@ -17,7 +17,7 @@ This does the writing down and the first draft.
 3. **Get the posts.** Every 5 minutes it looks for new rows and writes for the company, the founder or both. LinkedIn, X or blog, as text, a carousel outline or a video script.
 4. **Check and post.** You get a preview on Telegram. Fix it, mark it Approved, and post it yourself.
 
-Every morning it also searches fintech news on your topics and picks up to two stories you can use, each with an idea for how.
+Three times a day (7:40, 13:40 and 19:40) it also searches fintech news on your topics and picks up to two stories you can use, each with an idea for how.
 
 ## How it avoids filler and made-up facts
 
@@ -37,7 +37,7 @@ These checks catch a lot. They do not catch everything, so read each post before
 
 | File | What it does |
 |---|---|
-| `workflows/1-content-engine.json` | Writes the posts and finds the morning news |
+| `workflows/1-content-engine.json` | Writes the posts and finds the news three times a day |
 | `workflows/2-telegram-in.json` | Takes voice notes, messages and links from Telegram |
 | `sheet/Code.gs` | A small script inside your sheet that lets n8n read and write it |
 
