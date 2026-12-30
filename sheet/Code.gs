@@ -71,14 +71,17 @@ function setUp() {
     ['What it should never say', ''],
     ['Where it posts', 'Company: LinkedIn, X and the blog. Founder: LinkedIn and X.'],
     ['News to watch', ''],
-    ['Topics it posts about (anything else is skipped)', '']
+    ['Topics it posts about (anything else is skipped)', ''],
+    ['Website', ''],
+    ['Listen for (what people might ask online, separated by commas)', ''],
+    ['Posts to learn from (paste a few you love)', '']
   ]);
   const add = make('Add here', [['No.', 'Type', 'What was said or what happened', 'Who or where', 'Link', 'Date', 'Status']]);
-  list(add, 2, ['Sales call', 'Complaint', 'FAQ', 'Customer story', 'Online talk', 'Founder story', 'Brand story', 'Podcast', 'News']);
+  list(add, 2, ['Sales call', 'Complaint', 'FAQ', 'Customer story', 'Online talk', 'Founder story', 'Brand story', 'Podcast', 'News', 'Borrowed story']);
   list(add, 7, ['New', 'Used', 'Trying again', 'Skipped']);
   const posts = make('Posts', [['From no.', 'Type', 'For', 'Where', 'Format', 'Post', 'Check before posting', 'Status']]);
   list(posts, 3, ['Company', 'Founder']);
   list(posts, 4, ['LinkedIn', 'X', 'Blog']);
   list(posts, 5, ['Text', 'Carousel outline', 'Video script']);
-  list(posts, 8, ['Draft', 'Approved', 'Posted', 'Skip']);
+  list(posts, 8, ['Draft', 'Approved', 'Posted', 'Skip', 'Idea bank']);
 }
