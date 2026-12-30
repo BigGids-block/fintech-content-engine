@@ -41,8 +41,8 @@ That one is a made-up example, to show the format.
 ## How it keeps the bad ones away from you
 
 - **It skips things.** Anything vague, or outside your topics, gets no post, and it tells you why.
-- **A second AI scores every draft.** It is told to be harsh. Weak drafts are rewritten or thrown out.
-- **Plain code checks the AI.** It flags numbers that are not in your notes, quotes that are not word for word, X posts that are too long, marketing words, and news posts written from the headline only.
+- **A second AI scores every draft.** It is told to be harsh. Weak drafts are rewritten or thrown out. If Google's AI is too busy to edit, the post waits. You never get an unedited one.
+- **Plain code checks the AI.** It flags numbers that are not in your notes, quotes that are not word for word, X posts that are too long, marketing words, feelings nobody mentioned, and news posts written from the headline only.
 - **It learns your taste.** It looks at what you edit, approve, post and skip.
 - **Good extras are saved.** They wait in the idea bank for a quiet day.
 
@@ -104,7 +104,7 @@ You need n8n, a Google account, a Gemini API key and a Telegram bot. n8n has to 
 ## Limits
 
 - It only runs while n8n is running.
-- Gemini's free plan allows a limited number of requests a day. On a busy day some posts will wait until the next day.
+- Gemini's free plan allows a limited number of requests a day. It is also sometimes overloaded. Posts wait and try again, so some arrive late.
 - The bot must not have a webhook set, or be used by another workflow with a Telegram trigger.
 - It reads single X links you send. It does not search X.
 - Carousels and videos come out as outlines and scripts, not finished designs.
